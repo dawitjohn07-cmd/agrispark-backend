@@ -32,7 +32,7 @@ app.use(express.json({ limit: '2mb' }));
 
 app.use(
   cors({
-    origin: process.env.FRONTEND_URL || '*',
+    origin: true,
     credentials: true,
   })
 );
